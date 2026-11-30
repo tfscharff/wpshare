@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Sitemap
  * Description:       Shared care for a site. A wp-admin sitemap of every page (drafts included) where each page gets one owner, reminder emails to owners on dates you choose, notices from other plugins (such as wpa11y) sent to a page's owner, and control over what the public XML sitemap lists.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Thomas Scharff
  * License:           GPL-2.0+
  * Requires at least: 5.9
@@ -11,7 +11,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'WPSHARE_VERSION', '1.0.0' );
+define( 'WPSHARE_VERSION', '1.0.1' );
 define( 'WPSHARE_OPTION', 'wpshare' );            // settings; every write goes through wpshare_sanitize()
 define( 'WPSHARE_STATE', 'wpshare_state' );       // {checked: 'Y-m-d'}, the last day the reminder check ran
 define( 'WPSHARE_LOG', 'wpshare_log' );           // recent emails, newest first

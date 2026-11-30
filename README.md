@@ -49,4 +49,5 @@ do_action( 'wpshare_notify', $post_id, array(
 
 ## Changelog
 
+- **1.0.1** (2026-11-30) — The plugin's author is now listed as Thomas Scharff. No change to how the plugin works.
 - **1.0.0** (2026-10-28) — First release: Sitemap screen with page owners and reviews, reminder emails on chosen dates, the `wpshare_notify` surface for other plugins, and public XML sitemap settings.
