@@ -3,7 +3,7 @@
  * Plugin Name:       Sitemap
  * Description:       Shared care for a site. A wp-admin sitemap of every page (drafts included) where each page gets one owner, reminder emails to owners on dates you choose, notices from other plugins (such as wpa11y) sent to a page's owner, and control over what the public XML sitemap lists.
  * Version:           1.0.0
- * Author:            Madeleine Clark Wallace Library
+ * Author:            Thomas Scharff
  * License:           GPL-2.0+
  * Requires at least: 5.9
  * Requires PHP:      7.2
