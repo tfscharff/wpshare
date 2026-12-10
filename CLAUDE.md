@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this is
 
 **wpshare**, shown as **Sitemap**: a single-file WordPress plugin (`wpshare.php`) for sharing
-responsibility for a site. Built for the Wallace Library site (library.wheatoncollege.edu, WP Engine
+responsibility for a site. Built for a college library's site (WP Engine
 behind Cloudflare), usable by any site. It also controls the public XML sitemap, replacing a stopgap
 in the theme (see below). Repo: https://github.com/tfscharff/wpshare (public, GPLv2, like the
 sibling plugins).
@@ -26,7 +26,7 @@ sitemaps 404). wpa11y 1.5.0 calls `wpshare_notify` when its email setting is "ea
 ## Background the user has already given
 
 - WordPress core has generated the XML sitemap since 5.5, and it's live:
-  - `https://library.wheatoncollege.edu/wp-sitemap.xml`; `/sitemap.xml` 301-redirects to it;
+  - `https://<the site>/wp-sitemap.xml`; `/sitemap.xml` 301-redirects to it;
   - `robots.txt` names it on a `Sitemap:` line.
 - On 2026-10-28 the core sitemap listed four post types plus users:
   - `page` (the real pages);
@@ -34,10 +34,10 @@ sitemaps 404). wpa11y 1.5.0 calls `wpshare_notify` when its email setting is "ea
     to be landed on from a search);
   - the users sitemap (`wp-sitemap-users-1.xml`), which exposes staff login names.
 - The same day, as a stopgap, two filters were added to the end of the theme's `functions.php`
-  (`Documents\wheatonlibrary`):
-  - `wheatonlibrary_sitemap_post_types` on `wp_sitemaps_post_types`, which drops the three foyer
+  (the site's theme folder under `Documents`):
+  - `<theme>_sitemap_post_types` on `wp_sitemaps_post_types`, which drops the three foyer
     types;
-  - `wheatonlibrary_sitemap_providers` on `wp_sitemaps_add_provider`, which drops `users`.
+  - `<theme>_sitemap_providers` on `wp_sitemaps_add_provider`, which drops `users`.
   Both were removed on 2026-10-28 once wpshare 1.0.0 was installed. Don't add sitemap code back
   to the theme.
 - The user decided on a plugin rather than an off-the-shelf one (Yoast, Rank Math): those bring a
@@ -111,7 +111,7 @@ without asking; only check in if the bump category (patch, minor, major) is ambi
 ## Site rules that apply here
 
 - Edit this repo locally, then commit and push. Never edit it through the GitHub API.
-- The theme folder `Documents\wheatonlibrary` live-syncs to production. Don't put anything for this
+- The site's theme folder under `Documents` live-syncs to production. Don't put anything for this
   plugin there.
 - Never import `mysql.sql` anywhere. Never enter passwords; the user logs in.
 - Keep designs simple and explainable. Do exactly what was asked, and raise any conflict instead of
