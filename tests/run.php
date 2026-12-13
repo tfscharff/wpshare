@@ -70,7 +70,7 @@ function wp_mail( $to, $subject, $body ) { $GLOBALS['wps_mail'][] = compact( 'to
 function wp_date( $fmt ) { return date( $fmt, strtotime( $GLOBALS['wps_today'] . ' 09:30:00' ) ); }
 function admin_url( $p = '' ) { return 'https://example.test/wp-admin/' . $p; }
 function home_url( $p = '' ) { return 'https://example.test' . $p; }
-function get_bloginfo( $k ) { return 'Wallace &amp; Library'; }
+function get_bloginfo( $k ) { return 'Example &amp; Library'; }
 function wp_specialchars_decode( $s, $q = ENT_NOQUOTES ) { return htmlspecialchars_decode( $s, ENT_QUOTES ); }
 function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES, 'UTF-8', false ); }
 function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES, 'UTF-8', false ); }
